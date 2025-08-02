@@ -1,0 +1,14 @@
+body{
+    background-color: black;
+}
+h1{color: white;text-align: center;margin-top: 0px; margin-bottom: 2px;
+}
+p{
+    background-color: white;color: black; margin: 150px ;padding: 20px;margin-top: 2px;margin-bottom:1px ;
+}
+h2{
+    background-color: white;color: black;padding: 7px;margin-left: 120px;margin-right: 170px;margin-bottom: 5px;margin-top: 7px; 
+}
+*{
+    margin: 0;
+}

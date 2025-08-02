@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+video{
+position: absolute;
+top: 0;
+left: 0;
+z-index: -4;
+background-color: black;
+}
+.cover{
+position: absolute;
+z-index: 2;
+top: 20%;
+width: 50%;
+left: 25%;
+height: 700px;
+background-color: rgba(0, 255, 255, 0.175);
+
+}
+.h1{
+
+}
+.discrib{
+
+}
+.btn{
+position: absolute;
+top: 40%;
+width: 30%;
+left: 40%;
+background-color: aqua;
+border: 0;
+padding: 2%;
+border-radius: 20px;
+color: white;
+}
+#search{
+position: absolute;
+top: 40%;
+width: 40%;
+left: 30%;
+padding: 8px 2% 8px 3%;
+border: rgb(4, 220, 240) 2px solid;
+border-radius: 20px;
+background-color: rgba(240, 248, 255, 0.223);
+outline: 0;
+color: white;
+background-image: url("search.jpg");
+background-size: 30px 100%;
+background-repeat: no-repeat;
+z-index: 4;
+}
+    </style>
+</head>
+<body>
+    <div class="cover">
+        <h1 class="h1">welcome to tourism</h1>
+        <p class="discrib">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, inventore fugiat. Et corrupti iusto reiciendis provident impedit at expedita. Nisi consequuntur
+             aperiam expedita est ea architecto! Dignissimos ex ipsum ea?</p>
+             <button class="btn" onclick="alert('hello welcome to france!!! your name please')">get started</button>
+            
+    </div>
+    <input placeholder="Search for ......." type="text" name="" id="search">
+    <video width="100%" height="700px"  autoplay muted loop>
+        <source src="v1.mp4" type="video/mp4" >
+    </video>
+
+</body>
+</html>

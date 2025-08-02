@@ -1,0 +1,56 @@
+
+label{
+    font-size: xx-large;
+   
+}
+#text{
+    margin-left: 638px;
+    height: 40px;
+    border-radius: 6px;
+
+     
+}
+#pass{
+    margin-left: 137px;
+    height: 40px;
+     border-radius: 6px;
+}
+.button{
+    margin-left: 327px;
+    width: 301px;
+    height: 40px;
+    font-size: large;
+    border-radius: 8px;
+      border: solid 1px;
+      background-color: rgb(46, 112, 243);
+      color: white;
+}
+#a{
+      margin-left: 699px;
+      text-decoration: none;
+      font-size: large;
+      
+}
+#sub{
+      margin-left: 660px;
+      width: 250px;
+      height: 40px;
+      font-size: large;
+      background-color: rgb(67, 195, 67);
+      color: white;
+      border-radius: 8px;
+      border: solid 1px;
+}
+p{
+      margin-left: 800px;
+     
+}
+
+.all{
+margin-left: 200px;
+margin-top: 100px;
+width: 100%;
+}
+h2{
+    color: rgb(86, 106, 186);
+}

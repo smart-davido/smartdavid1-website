@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    span{
+      color: red;
+    }
+    label{
+      margin-left: 10%;
+    }
+input{
+  margin-left: 100px;
+}
+  </style>
+</head>
+<body>
+<!-- get -->
+<form action="back.php" method="post" target="_blank" autocomplete="on" enctype="multipart/form-data">
+<fieldset>
+  <legend>personal infor..</legend>
+  <label for="fname">fullname: <span>*</span></label>
+<input id="fname" type="text" placeholder="full name"> <input type="text"><br>
+<textarea  id="" cols="56" rows="23">
+input your info.........
+
+</textarea>
+<button type="button"> click me</button>
+<br>
+<input type="submit" value="sign up">
+<input type="reset" value="cancel">
+<br>
+
+<label for="car">Cars:</label>
+<select id="car" multiple>
+<option value="BMW">BMW</option>
+<option value="Benz">Benz</option>
+<option selected value="Toyota">Toyota</option>
+<option value="Honda">Honda</option>
+<option value="Tesla">Tesla</option>
+</select><br>
+<input type="text" list="ko">
+<datalist id="ko">
+  <option value="wednesday">
+  <option value="next week">
+  <option value="white money">
+</datalist>
+<br>
+<input type="file" multiple>
+</fieldset>
+
+</form>
+
+<!-- <a href="atrium.jpg" target="_blank" >image 1</a>
+<a href="atrium.jpg"  >image 2</a> -->
+
+</body>
+</html>

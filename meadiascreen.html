@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        /* background-color: aqua; */
+      }
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        /* position: -webkit-sticky; */
+      }
+      nav a {
+        display: block;
+        text-decoration: none;
+        padding: 10px 2%;
+        background-color: yellow;
+        text-align: center;
+        float: left;
+        width: 16%;
+      }
+      a:hover {
+        background-color: rgba(0, 0, 0, 0.901);
+        color: yellow;
+      }
+      div {
+        background-color: hotpink;
+        width: 18%;
+        margin: 2%;
+        padding: 1.5%;
+        float: left;
+      }
+
+      /* tablet */
+      @media screen and (max-width: 900px) {
+        body {
+          /* background-color: rgb(73, 228, 11); */
+          background-image: url("1674331852026.jpg");
+        }
+        div {
+          width: 43%;
+        }
+      }
+      /* phone */
+      @media screen and (max-width: 500px) {
+        body {
+          /* background-color: goldenrod; */
+        }
+        nav a {
+          float: none;
+          width: 100%;
+        }
+        nav {
+          position: relative;
+        }
+        div {
+          float: none;
+          width: 100%;
+          margin: 2% 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="">Home</a>
+      <a href="">service</a>
+      <a href="">Contact</a>
+      <a href="">About</a>
+      <a href="">More..</a>
+    </nav>
+
+    <div>
+      <h1>my heading</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis
+        doloremque nemo laboriosam cum aperiam autem molestias ab minus tempore
+        perferendis eius ipsum accusamus magni, recusandae consequuntur
+        dignissimos, voluptatum vero illum.
+      </p>
+    </div>
+    <div>
+      <h1>my heading</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis
+        doloremque nemo laboriosam cum aperiam autem molestias ab minus tempore
+        perferendis eius ipsum accusamus magni, recusandae consequuntur
+        dignissimos, voluptatum vero illum.
+      </p>
+    </div>
+    <div>
+      <h1>my heading</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis
+        doloremque nemo laboriosam cum aperiam autem molestias ab minus tempore
+        perferendis eius ipsum accusamus magni, recusandae consequuntur
+        dignissimos, voluptatum vero illum.
+      </p>
+    </div>
+    <div>
+      <h1>my heading</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis
+        doloremque nemo laboriosam cum aperiam autem molestias ab minus tempore
+        perferendis eius ipsum accusamus magni, recusandae consequuntur
+        dignissimos, voluptatum vero illum.
+      </p>
+    </div>
+  </body>
+</html>

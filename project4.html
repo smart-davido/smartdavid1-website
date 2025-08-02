@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form project</title>
+    </head>
+    <style>
+        h3{
+            color: green;
+        }
+        form,h3,ul{
+            margin-left: 13%; 
+        }
+
+         form{
+            margin-right: 13%;
+         }
+
+          label{
+            margin-left: 12%;   
+          } 
+       
+          span{
+            color: red;
+          }
+          label,input,select{
+            margin-top: 1%;
+          }
+          body{
+            background-color: snow;
+          }
+    </style>
+    <body>
+        <h3>Upload Resume</h3>
+        <ul>
+            <li style="list-style: none;">You are adviced to adhere to the following instructions while uploading your profile:</li>
+            <li>fill the form below correctly.</li>
+            <li>the form will not submit unless all the needed feilds are filled</li>
+            <li>Fields marked * are compulsory.</li>
+            <li>Also ensure to ipload your profile.</li>
+        </ul>
+        <form action="" autocomplete="on" method="post">
+            <fieldset>
+                <legend style="color:green;">Personal information</legend>
+               <label for="fname">Full name:<span>*</span></label >
+               <input type="text" name="fname" id="fname" placeholder="First Name" style="margin-left: 5%; margin-right: 5%;">
+               <input type="text" name="sname" id="fname" placeholder="Middle Name">
+               <input type="text" name="tname" id="fname" placeholder="Last Name" style="margin-left: 5%;" > <br>
+               <label for="dobirth">Date of birth*</label>
+               <select name="Date" id="dobirth" style="margin-left: 3.5%; margin-right: 16.5%;">
+                 <option value="Day">Day</option>  
+                 <option value="1">1</option>  
+                 <option value="2">2</option>  
+                 <option value="3">3</option>  
+                 <option value="4">4</option>  
+                 <option value="5">5</option>  
+              </select>
+              <select name="dobirth" id="dobirth">
+                <option value="Month">Month</option>
+                <option value="January">January</option>
+                <option value="Febuary">Febuary</option>
+                <option value=">March">March</option>
+                <option value="April">April</option>
+                <option value="May">May</option>
+                <option value="June">June</option>
+                <option value="July">July</option>
+                <option value="August">August</option>
+                <option value="September">September</option>
+                <option value="0ctober">October</option>
+                <option value="November">November</option>
+                <option value="December">December</option>
+              </select>
+              <select name="dobirth" id="dobirth"  style="margin-left: 12.5%;">
+                <option value="Year">Year</option>
+                <option value="1998">1998</option>
+                <option value="1999">1999</option>
+                <option value="2000">2000</option>
+                <option value="2001">2001</option>
+                <option value="2002">2002</option>
+              </select><br>
+              <label for="sex">Sex<span>*</span></label>
+              <select name="sex" id="sex" style="margin-left: 9.5%;">
+                <option value="-select-">-select-</option>
+                <option value="Female"> Female</option>
+                <option value="Male"> Male</option>
+              </select><br>
+              <label for="Mstatus">Marital Status<span>*</span></label>
+              <select name="Mstatus" id="Mstatus" style="margin-left: 2.8%" >
+                <option value="-select-">-select-</option>
+                <option value="Single">Single</option>
+                <option value="Married">Married</option>
+                <option value="Divorced">Divorced</option>
+                <option value="Self_loved">Self_loved</option>
+              </select><br>
+              <label for="Religion">Religion<span>*</span></label>
+              <select name="Religion" id="Religion"style="margin-left: 6.5%" >
+                <option value="-select-">-select-</option>
+                <option value="Islam">Islam</option>
+                <option value="Christianity">Christianity</option>
+                <option value="Others">Others</option>
+                   </select><br>
+                   <label for="Address">Address<span>*</span></label>
+                <input type="text" name="Address" id="Address" size="70" style="margin-left: 7%"><br>
+                <label for="Country">Country<span>*</span></label>
+                <input type="text" name="Country" id="Country" size="30" style="margin-left: 7%"><br>
+                <label for="PHnumber">Phone Number<span>*</span></label>
+                <input type="text" name="PHnumber" id="PHnumber" size="30" style="margin-left: 2.2%"><br>
+                <label for="EAddress">Email Address<span>*</span></label>
+                <input type="email" name="EAddress" id="EAddress" size="30" style="margin-left: 2.6%"><br>
+                <label for="Nationality">Nationality<span>*</span></label>
+                <input type="text" name="Nationality" id="Nationality" size="30" style="margin-left: 4.8%"><br>
+                <label for="soorigin">State Of Origin<span>*</span></label>
+                <select name="soorigin" id="soorigin" style="margin-left: 2.4%">
+                    <option value="">-select-</option>
+                    <option value="">Anambra</option>
+                    <option value="">Enugu</option>
+                    <option value="">Abia</option>
+                    <option value="">Imo</option>
+                    <option value="">Lagos</option>
+                </select><br>
+                <label for="L.G.A">Local Gov. Area<span>*</span></label>
+                <input type="text" name="L.G.A" id="L.G.A" size="30"style="margin-left: 1.5%" ><br>
+                <label for="hmtown">Home Town*</label>
+                <input type="text" name="hmtown" id="hmtown"style="margin-left: 4.4%" >
+           </fieldset>
+           <fieldset>
+            <legend style="color: green;">Educational Record</legend>
+            <label for="TInstitution">Tetiary Institution 1<span>*</span></label>
+            <select name="TInstitution" id="TInstitution"style="margin-left: 12%">
+                <option value="UNIBEN">-select institution-</option>
+                <option value="UNN">UNN</option>
+                <option value="UNIZIK">UNIZIK</option>
+                <option value="UNIBEN">UNIBEN</option>
+                <option value="ESUT">ESUT</option>
+                <option value="ANSU">ANSU</option>
+                <option value="COOU">COOU</option>
+             </select><br>
+             <label for="sinstitution">Specify Institution<span>*</span></label>
+             <input type="text" name="sinstitution" id="sinstitution" size="65"style="margin-left:13%"><br>
+             <label for="dograduation">Date Of Graduation<span>*</span></label>
+             <select name="dograduation" id="dograduation"style="margin-left: 12%">
+                <option value="from">From</option>
+                <option value="1998">1998</option>
+                <option value="1999">1999</option>
+                <option value="2000">2000</option>
+                <option value="2000">2001</option>
+             </select>
+             <select name="dograduation" id="dograduation"style="margin-left: 46%">
+                <option value="to">To</option>
+                <option value="2020">2020</option>
+                <option value="2022">2022</option>
+                <option value="2023">2023</option>
+                <option value="2024">2024</option>
+             </select><br>
+             <label for="degree">Degree<span>*</span></label>
+             <select name="degree" id="degree"style="margin-left: 20.3%">
+                <option value="-select">-select-</option>
+                <option value="ond">OND</option>
+                <option value="hnd">HND</option>
+                <option value="phd">PHD</option>
+                <option value="mba">MBA</option>
+                <option value="b.a">B.A</option>
+                <option value="b.sc">B.SC</option>
+             </select><br>
+             <label for="cocertificate">Class Of Certificate<span>*</span></label>
+             <select name="cocertificate" id="cocertificate"style="margin-left: 12%" >
+                <option value="-select-">-select-</option>
+                <option value="First Class">First Class</option>
+                <option value="Second Class">Second Class</option>
+                <option value="Third Class">Third Class</option>
+             </select><br>
+             <label for="TInstitution">Tetiary Institution <span>*</span></label>
+             <select name="TInstitution" id="TInstitution"style="margin-left: 12.8%">
+                 <option value="">-select institution-</option>
+                 <option value="">UNN</option>
+                 <option value="">UNIZIK</option>
+                 <option value="">UNIBEN</option>
+                 <option value="">ESUT</option>
+                 <option value="">ANSU</option>
+                 <option value="">COOU</option>
+              </select><br>
+              <label for="sinstitution">Specify Institution<span>*</span></label>
+              <input type="text" name="sinstitution" id="sinstitution" size="65"style="margin-left: 12.8%" ><br>
+              <label for="dograduation">Date Of Graduation*</label>
+              <select name="dograduation" id="dograduation"style="margin-left: 11.8%">
+                 <option value="from">From</option>
+                 <option value="1998">1998</option>
+                 <option value="1999">1999</option>
+                 <option value="2000">2000</option>
+                 <option value="2000">2001</option>
+              </select>
+              <select name="dograduation" id="dograduation"style="margin-left: 45.8%">
+                 <option value="to">To</option>
+                 <option value="2020">2020</option>
+                 <option value="2022">2022</option>
+                 <option value="2023">2023</option>
+                 <option value="2024">2024</option>
+              </select><br>
+              <label for="degree">Degree*</label>
+              <select name="degree" id="degree"style="margin-left: 20%">
+                 <option value="-select">-select-</option>
+                 <option value="ond">OND</option>
+                 <option value="hnd">HND</option>
+                 <option value="phd">PHD</option>
+                 <option value="mba">MBA</option>
+                 <option value="b.a">B.A</option>
+                 <option value="b.sc">B.SC</option>
+              </select><br>
+              <label for="cocertificate">Class Of Certificate<span>*</span></label>
+              <select name="cocertificate" id="cocertificate"style="margin-left: 11.5%" >
+                 <option value="-select-">-select-</option>
+                 <option value="First Class">First Class</option>
+                 <option value="Second Class">Second Class</option>
+                 <option value="Third Class">Third Class</option>
+              </select><br>
+              <label for="TInstitution">Tetiary Institution 3<span>*</span></label>
+              <select name="TInstitution" id="TInstitution"style="margin-left: 11.5%" >
+                  <option value="">-select institution-</option>
+                  <option value="">UNN</option>
+                  <option value="">UNIZIK</option>
+                  <option value="">UNIBEN</option>
+                  <option value="">ESUT</option>
+                  <option value="">ANSU</option>
+                  <option value="">COOU</option>
+               </select><br>
+               <label for="sinstitution">Specify Institution<span>*</span></label>
+               <input type="text" name="sinstitution" id="sinstitution" size="65"style="margin-left: 12.5%" ><br>
+               <label for="dograduation">Date Of Graduation<span>*</span></label>
+               <select name="dograduation" id="dograduation"style="margin-left: 11.5%">
+                  <option value="from">From</option>
+                  <option value="1998">1998</option>
+                  <option value="1999">1999</option>
+                  <option value="2000">2000</option>
+                  <option value="2000">2001</option>
+               </select>
+               <select name="dograduation" id="dograduation"style="margin-left: 46%">
+                  <option value="to">To</option>
+                  <option value="2020">2020</option>
+                  <option value="2022">2022</option>
+                  <option value="2023">2023</option>
+                  <option value="2024">2024</option>
+               </select><br>
+               <label for="degree">Degree<span>*</span></label>
+               <select name="degree" id="degree"style="margin-left: 19.8%">
+                  <option value="-select">-select-</option>
+                  <option value="ond">OND</option>
+                  <option value="hnd">HND</option>
+                  <option value="phd">PHD</option>
+                  <option value="mba">MBA</option>
+                  <option value="b.a">B.A</option>
+                  <option value="b.sc">B.SC</option>
+               </select><br>
+               <label for="cocertificate">Class Of Certificate<span>*</span></label>
+               <select name="cocertificate" id="cocertificate" style="margin-left: 11.5%">
+                  <option value="-select-">-select-</option>
+                  <option value="First Class">First Class</option>
+                  <option value="Second Class">Second Class</option>
+                  <option value="Third Class">Third Class</option>
+               </select><br>
+               <label for="pschool">Primary School<span>*</span></label>
+               <input type="text" name="pschool" id="pschool" style="margin-left: 14%"><br>
+               <label for="dograduation">Date Of Graduation<span>*</span></label>
+               <select name="dograduation" id="dograduation"style="margin-left: 11%">
+                <option value="from">From</option>
+                <option value="1999">1999</option><br>
+                </select>
+                <select name="dograduation" id="dograduation"style="margin-left: 46.5%" >
+                  <option value="">To</option>
+                  <option value="">2020</option>
+                </select><br>
+                <label for="certificate">Certificate<span>*</span></label>
+                <select name="certificate" id="certificate"style="margin-left: 17%">
+                    <option value="-select-">-select-</option>
+                    <option value="-fsh"> First School Leaving</option>
+                    </select><br>
+                    <label for="sschool">Secondary School<span>*</span></label>
+                    <input type="text" name="sschool" id="sschool"style="margin-left: 12%" ><br>
+                    <label for="dograduation">Date Of Graduation<span>*</span></label>
+                    <select name="dograduation" id="dograduation"style="margin-left: 11%">
+                    <option value="from">From</option>
+                    <option value="1999">1999</option><br>
+                    </select>
+                    <select name="dograduation" id="dograduation"style="margin-left: 47%" >
+                    <option value="">To</option>
+                    <option value="">2020</option>
+                    </select><br>
+                    <label for="certificate">Certificate<span>*</span></label>
+                    <select name="certificate" id="certificate"style="margin-left: 17%">
+                    <option value="-select-">-select-</option>
+                    <option value="-waec"> WAEC</option>
+                    </select><br>
+                <label for="pqualification">Professional Qualifications(if any)</label><br>
+                <label for="institution">Institution 1</label>
+                <input type="text" name="institution" id="institution" size="35"style="margin-left: 17%"><br>
+                <label for="certificate">Certifiicate</label>
+                <input type="text" name="certificate" id="certificate"style="margin-left: 17.5%"><br>
+                <label for="institution">Institution 2</label>
+                <input type="text" name="institution" id="institution" size="35"style="margin-left: 17%"><br>
+                <label for="certificate">Certifiicate</label>
+                <input type="text" name="certificate" id="certificate"style="margin-left: 17.5%"><br>
+            </fieldset>
+           <Fieldset>
+            <Legend style="color: green;">Work Experience</Legend>
+            <label for="Company">Company 1</label>
+            <input type="text" name="Company" id="Company" size="35"style="margin-left: 4.5%">
+            <select name="from" id="from"style="margin-left: 15.5%">
+                <option value="from">From</option>
+            </select>
+            <select name="to" id="to">
+                <option value="to">To</option>
+            </select> <br>
+            <label for="Company">Company 2</label>
+            <input type="text" name="Company" id="Company" size="35"style="margin-left: 4.5%">
+            <select name="from" id="from"style="margin-left: 15.5%">
+                <option value="from">From</option>
+            </select>
+            <select name="to" id="to">
+                <option value="to">To</option>
+            </select><br>
+            <label for="">Company 3</label>
+            <input type="text" name="Company" id="Company" size="35"style="margin-left: 4.5%">
+            <select name="from" id="from"style="margin-left: 15.5%">
+                <option value="from">From</option>
+            </select>
+            <select name="to" id="to">
+                <option value="to">To</option>
+            </select><br>
+           </Fieldset>
+         <fieldset>
+            <legend style="color: green;">Referee</legend>
+            <label for="Referee">Referee 1 Full Name<span>*</span></label>
+            <input type="text" name="Referee" id="Referee" size="35"style="margin-left: 8%"><br>
+            <label for="phone number">Phone Number<span>*</span></label>
+            <input type="text" name="pnumber" id="pnumber"style="margin-left: 12%"><br>
+            <label for="email">Email(optional)<span>*</span></label>
+            <input type="email" name="email" id="email" size="35"style="margin-left: 11.5%"><br>
+            <label for="Referee">Referee 2 Full Name<span>*</span></label>
+            <input type="text" name="Referee" id="Referee" size="35"style="margin-left: 8%"><br>
+            <label for="phone number">Phone Number<span>*</span></label>
+            <input type="text" name="pnumber" id="pnumber"style="margin-left: 12%"><br>
+            <label for="email">Email(optional)<span>*</span></label>
+            <input type="email" name="email" id="email" size="35"style="margin-left: 11.5%"><br>
+        </fieldset>
+<fieldset>
+    <legend style="color: green;">Additional Infomation</legend>
+    <label for="dyourself">Describe Yourself</label>
+    <input type="text" name="dyourself" id="dyourself" size="60"style="margin-left: 20%"><br>
+    <label for="cobjective">What is you career objective?</label>
+    <input type="text" name="cobjective" id="cobjective" size="60"style="margin-left: 12%"><br>
+    <label for="ygwcsf">Your greatest work challange so far?</label>
+    <input type="text" name="ygwcsf" id="ygwcsf" size="60"style="margin-left: 7.4%"><br>
+    <label for="hdysisf">How did you slove it so far</label>
+    <input type="text" name="hdysisf" id="hdysisf" size="60"style="margin-left: 13.6%"><br>
+    <label for="upicture">Upload Picture<span>*</span></label>
+    <input type="file" name="upicture" id="upicture"style="margin-left: 21%"><br>
+    <input type="button" value="Submit" style="margin-left:12%">
+    <input type="reset" value="Reset" style="margin-left: 26.5%">
+</fieldset>
+        </form>
+    </body>
+
+</html>
